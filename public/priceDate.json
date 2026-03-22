@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "name": "Starter",
+    "price": 20,
+    "duration": "month",
+    "features": [
+      "Access to gym floor (6 AM - 2 PM)",
+      "Standard locker room access",
+      "Free high-speed WiFi",
+      "One-time orientation session",
+      "Water refill station access"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+
+    "popular":true,
+    "price": 45,
+    "duration": "month",
+    "features": [
+      "Full 24/7 gym floor access",
+      "Unlimited group fitness classes",
+      "Access to sauna and steam room",
+      "2 Guest passes per month",
+      "Monthly body composition analysis",
+      "Access to mobile workout app"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Pro",
+     "popular":true,
+    "price": 75,
+    "duration": "month",
+    "features": [
+      "Everything in Standard plan",
+      "1 Monthly personal training session",
+      "Personalized nutrition plan",
+      "Complimentary towel service",
+      "Discounted rates on protein shakes",
+      "Premium locker with phone charger",
+      "Priority booking for spin classes"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Ultimate",
+    "price": 120,
+    "duration": "month",
+    "features": [
+      "All-access to all gym locations",
+      "Unlimited personal training sessions",
+      "Weekly progress check-ins",
+      "Free laundry service for gym kit",
+      "Daily pre-workout or protein shake",
+      "Private VIP changing area",
+      "Access to recovery lounge & massage chairs",
+      "Free parking in reserved spots"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Student/Senior",
+    "price": 30,
+    "duration": "month",
+    "features": [
+      "Full gym floor access",
+      "Standard locker room use",
+      "Free WiFi",
+      "Off-peak group class access",
+      "Quarterly fitness workshop",
+      "Valid ID required at signup"
+    ]
+  }
+]
